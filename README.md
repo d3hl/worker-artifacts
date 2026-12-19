@@ -8,6 +8,14 @@ unpacks, with their licenses.
 
 Files are in the [releases](https://github.com/d3hl/worker-artifacts/releases).
 
+## Release `worker-runtimes-2026-12-19`
+
+| Archive | SHA-256 | Contents | Source | License |
+|---|---|---|---|---|
+| `orca-1.4.314-linux-x64.tar.gz` | `167e03c9b880d4c4a2da17d74371254e1768232e7600741d9b03229a586aa4e0` | One top folder `orca-1.4.314-linux-x64/` with the extracted contents of the official `orca-linux.AppImage` plus `LICENSE.orca` | [stablyai/orca](https://github.com/stablyai/orca) [v1.4.314](https://github.com/stablyai/orca/releases/tag/v1.4.314) `orca-linux.AppImage` (sha256 `9c627cf7421918520133b13b37b7859071810e880efe8d6d2bcf3ec18ce6bfaf`, as published by GitHub) | MIT ([LICENSE](https://github.com/stablyai/orca/blob/v1.4.314/LICENSE)); Electron and Chromium notices are inside the archive (`LICENSE.electron.txt`, `LICENSES.chromium.html`) |
+
+OpenCode is unchanged; its archive stays in `worker-runtimes-2026-12-04`.
+
 ## Release `worker-runtimes-2026-12-18`
 
 | Archive | SHA-256 | Contents | Source | License |
